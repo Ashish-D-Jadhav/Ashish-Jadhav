@@ -69,5 +69,5 @@ End-to-end Security Operations Center implementation using Wazuh, Sysmon and cus
 - Active Response Configuration
 - Incident Investigation
 
-- - [Part 1 - Build the Wazuh Environment](https://github.com/Ashish-D-Jadhav/repository-name-part1)
+- [Part 1 - Build the Wazuh Environment](https://github.com/Ashish-D-Jadhav/SOC-Incident-Investigation.git)
 
