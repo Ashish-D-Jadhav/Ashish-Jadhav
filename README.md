@@ -61,7 +61,7 @@ I enjoy building security labs, developing detection rules and investigating sec
 
 End-to-end Security Operations Center implementation using Wazuh, Sysmon and custom detection rules.
 
-- Wazuh Deployment
+- [Wazuh Deployment](https://github.com/Ashish-D-Jadhav/SOC-Incident-Investigation/tree/Part-1-Wazuh-Agent-Deployment)
 - Sysmon Integration
 - Telemetry Analysis
 - SOC Dashboard Development
