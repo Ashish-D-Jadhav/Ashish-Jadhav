@@ -65,9 +65,7 @@ End-to-end Security Operations Center implementation using Wazuh, Sysmon and cus
 - [Sysmon Integration](https://github.com/Ashish-D-Jadhav/SOC-Incident-Investigation/tree/Part-2-Connect-Agents-and-Deploy-Sysmon)
 - [Telemetry Analysis](https://github.com/Ashish-D-Jadhav/SOC-Incident-Investigation/tree/Part-3-Generate-and-Analyse-Telemetry)
 - [SOC Dashboard Development](https://github.com/Ashish-D-Jadhav/SOC-Incident-Investigation/tree/Part-4-Build-Your-SOC-Dashboard)
-- Custom Detection Rules
-- Active Response Configuration
-- Incident Investigation
-
-- [Part 1 - Build the Wazuh Environment](https://github.com/Ashish-D-Jadhav/SOC-Incident-Investigation/tree/Part-5-File-Integration-Monitor)
+- [Custom Detection Rules](https://github.com/Ashish-D-Jadhav/SOC-Incident-Investigation/tree/Part-6-Active-Response)
+- [Active Response Configuration](https://github.com/Ashish-D-Jadhav/SOC-Incident-Investigation/tree/Part-6-Active-Response)
+- [Incident Investigation](https://github.com/Ashish-D-Jadhav/SOC-Incident-Investigation/tree/Part-7-Incident-Investigation-Report)
 
